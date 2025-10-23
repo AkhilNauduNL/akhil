@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #111;
+    color: white;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 2.5em;
+    color: #fff;
+}
+
+header span {
+    color: #20d15a;
+}
+
+.free-btn {
+    background: #20d15a;
+    border: none;
+    color: black;
+    padding: 8px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    margin: 10px 0;
+    cursor: pointer;
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    justify-content: center;
+}
+
+.menu-card {
+    padding: 20px;
+    border-radius: 15px;
+    background: #1a1a1a;
+    box-shadow: 0 0 20px rgba(255,255,255,0.05);
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    transform: scale(1.03);
+}
+
+.menu-card h2 {
+    margin-bottom: 15px;
+    font-size: 1.3em;
+}
+
+.menu-card ul {
+    list-style: none;
+}
+
+.menu-card li {
+    display: flex;
+    justify-content: space-between;
+    margin: 6px 0;
+    border-bottom: 1px dashed rgba(255,255,255,0.2);
+    padding-bottom: 4px;
+}
+
+.green h2 { color: #20d15a; }
+.yellow h2 { color: #ffcc00; }
+.red h2 { color: #ff5555; }
+.blue h2 { color: #33ccff; }
+.purple h2 { color: #cc66ff; }
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #888;
+    font-size: 0.9em;
+}
+body {
+    background: url('images/menu background image.jpg') center/cover no-repeat fixed;
+}
